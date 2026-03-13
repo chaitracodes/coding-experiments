@@ -1,0 +1,8 @@
+code = '''
+print("Hello from generated code!")
+'''
+
+with open("generated.py", "w") as f:
+    f.write(code)
+
+print("Python file created!")
